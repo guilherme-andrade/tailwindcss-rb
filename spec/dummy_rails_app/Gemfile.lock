@@ -7,7 +7,7 @@ PATH
       dry-configurable (~> 1.0)
       dry-initializer (~> 3.0)
       listen
-      parser (~> 3.0)
+      parser (>= 2.5)
 
 GEM
   remote: https://rubygems.org/
@@ -151,7 +151,7 @@ GEM
       timeout
     net-smtp (0.5.1)
       net-protocol
-    nio4r (2.7.4)
+    nio4r (2.8.1)
     nokogiri (1.18.9-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.18.9-aarch64-linux-musl)
@@ -177,7 +177,7 @@ GEM
     psych (5.2.6)
       date
       stringio
-    puma (6.6.1)
+    puma (7.2.3)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.1.16)
@@ -276,7 +276,7 @@ PLATFORMS
 
 DEPENDENCIES
   debug
-  puma (~> 6.0)
+  puma (~> 7.2)
   rails (>= 6.0)
   rspec-rails
   sqlite3 (~> 1.4)
